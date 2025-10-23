@@ -1,0 +1,1 @@
+print("The time complexity of the first function is O(n) \nThe time complexity of the second function is O(11-n)")
